@@ -1,0 +1,1 @@
+{"description":"Skyline Courier — a chase-view flight game for make.fun's Make the best flight game bounty.","license":"MIT","name":"skyline-courier","private":true,"scripts":{"serve":"node serve.ts","start":"node main.ts"},"type":"module","version":"1.0.0"}
